@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<settings>
+    <category label="Listas de canales">
+        <setting label="Lista 1" type="lsep"/>
+        <setting id="list1_name" type="text" label="Nombre en el menú" default="Lista 1"/>
+        <setting id="list1_url" type="text" label="URL (M3U, TXT, JSON o web)" default=""/>
+        <setting label="Lista 2" type="lsep"/>
+        <setting id="list2_name" type="text" label="Nombre en el menú" default="Lista 2"/>
+        <setting id="list2_url" type="text" label="URL (M3U, TXT, JSON o web)" default=""/>
+        <setting label="Lista 3" type="lsep"/>
+        <setting id="list3_name" type="text" label="Nombre en el menú" default="Lista 3"/>
+        <setting id="list3_url" type="text" label="URL (M3U, TXT, JSON o web)" default=""/>
+        <setting label="Lista 4" type="lsep"/>
+        <setting id="list4_name" type="text" label="Nombre en el menú" default="Lista 4"/>
+        <setting id="list4_url" type="text" label="URL (M3U, TXT, JSON o web)" default=""/>
+        <setting label="Lista 5" type="lsep"/>
+        <setting id="list5_name" type="text" label="Nombre en el menú" default="Lista 5"/>
+        <setting id="list5_url" type="text" label="URL (M3U, TXT, JSON o web)" default=""/>
+    </category>
+    <category label="Agenda">
+        <setting label="Si no pones ninguna URL, la agenda no aparece en el menú" type="lsep"/>
+        <setting id="agenda1_url" type="text" label="URL de agenda 1" default=""/>
+        <setting id="agenda2_url" type="text" label="URL de agenda 2" default=""/>
+        <setting id="agenda3_url" type="text" label="URL de agenda 3" default=""/>
+    </category>
+    <category label="General">
+        <setting id="use_external_player" type="bool" label="Usar motor AceStream directo (sin Horus)" default="false"/>
+        <setting id="cache_minutes" type="number" label="Minutos que se reutiliza una lista ya descargada" default="30"/>
+        <setting id="timeout" type="number" label="Tiempo de espera de conexión (segundos)" default="15"/>
+        <setting id="stale_days" type="number" label="Avisar si una lista lleva estos días sin cambios (0 = nunca)" default="3"/>
+        <setting id="show_changelog" type="bool" label="Mostrar novedades al actualizar" default="true"/>
+        <setting id="last_run_version" type="text" label="" default="" visible="false"/>
+    </category>
+</settings>

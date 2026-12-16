@@ -1,69 +1,40 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="plugin.video.acestream_channels" name="[COLOR FF00FFFF]Acestream Channels[/COLOR]" version="1.2.4" provider-name="Gunter25">
-        <extension point="xbmc.python.pluginsource" library="addon.py">
-            <provides>video</provides>
-        </extension>
-        <extension point="xbmc.addon.metadata">
-            <summary>Addon para ver canales de Acestream</summary>
-            <description>
-                Reproduce canales Acestream directamente en Kodi.
-                Requiere la instalación de Ace Stream Engine en tu dispositivo.
-                Este addon solo muestra y organiza enlaces disponibles públicamente en internet. No aloja, distribuye ni es responsable del contenido enlazado. El uso del addon es responsabilidad del usuario.
-                Fuentes web: [COLOR FF00FFFF]https://eventos-eight-dun.vercel.app/
-            </description>
-            <platform>all</platform>
-            <assets><icon>icon.png</icon> </assets>
-        </extension>
-    </addon>
+<addon id="plugin.video.acestream_channels" name="[COLOR FF00FFFF]Acestream Channels[/COLOR]" version="1.3.0" provider-name="Gunter25">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="addon.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="es_ES">Reproduce listas de canales AceStream en Kodi</summary>
+        <description lang="es_ES">Reproduce en Kodi las listas de canales AceStream que configures en Ajustes (M3U, TXT, JSON o páginas web). Requiere Horus o el motor Ace Stream en tu dispositivo. El addon no aloja ni distribuye contenido: solo lee las listas que el usuario añade, y el uso que se haga de ellas es responsabilidad de cada usuario.</description>
+        <platform>all</platform>
+        <news>v1.3.0: listas configurables en Ajustes, lector M3U/TXT/JSON/web, copia guardada de las listas y arreglos de estabilidad.</news>
+        <assets>
+            <icon>icon.png</icon>
+        </assets>
+    </extension>
+</addon>
 
-<addon id="plugin.video.acestream_channels" name="[COLOR FF00FFFF]Acestream Channels[/COLOR]" version="1.2.6" provider-name="Gunter25">
-        <extension point="xbmc.python.pluginsource" library="addon.py">
-            <provides>video</provides>
-        </extension>
-        <extension point="xbmc.addon.metadata">
-            <summary>Addon para ver canales de Acestream</summary>
-            <description>
-                Reproduce canales Acestream directamente en Kodi.
-                Requiere la instalación de Ace Stream Engine en tu dispositivo.
-                Este addon solo muestra y organiza enlaces disponibles públicamente en internet. No aloja, distribuye ni es responsable del contenido enlazado. El uso del addon es responsabilidad del usuario.
-                Fuentes web: [COLOR FF00FFFF]https://eventos-eight-dun.vercel.app/
-            </description>
-            <platform>all</platform>
-            <assets><icon>icon.png</icon> </assets>
-        </extension>
-    </addon>
-
-    <addon id="plugin.video.acestream_channels" name="[COLOR FF00FFFF]Acestream Channels[/COLOR]" version="1.2.7" provider-name="Gunter25">
-        <extension point="xbmc.python.pluginsource" library="addon.py">
-            <provides>video</provides>
-        </extension>
-        <extension point="xbmc.addon.metadata">
-            <summary>Addon para ver canales de Acestream</summary>
-            <description>
-                Reproduce canales Acestream directamente en Kodi.
-                Requiere la instalación de Ace Stream Engine en tu dispositivo.
-                Este addon solo muestra y organiza enlaces disponibles públicamente en internet. No aloja, distribuye ni es responsable del contenido enlazado. El uso del addon es responsabilidad del usuario.
-                Fuentes web: [COLOR FF00FFFF]https://eventos-eight-dun.vercel.app/
-            </description>
-            <platform>all</platform>
-            <assets><icon>icon.png</icon> </assets>
-        </extension>
-    </addon>
-
-    <addon id="plugin.video.acestream_channels" name="[COLOR FF00FFFF]Acestream Channels[/COLOR]" version="1.2.9" provider-name="Gunter25">
-        <extension point="xbmc.python.pluginsource" library="addon.py">
-            <provides>video</provides>
-        </extension>
-        <extension point="xbmc.addon.metadata">
-            <summary>Addon para ver canales de Acestream</summary>
-            <description>
-                Reproduce canales Acestream directamente en Kodi.
-                Requiere la instalación de Ace Stream Engine en tu dispositivo.
-                Este addon solo muestra y organiza enlaces disponibles públicamente en internet. No aloja, distribuye ni es responsable del contenido enlazado. El uso del addon es responsabilidad del usuario. Gracias a todos los usuarios online por ofrecer estas listas y enlaces disponibles.
-            </description>
-            <platform>all</platform>
-            <assets><icon>icon.png</icon> </assets>
-        </extension>
-    </addon>
-    </addons>
+<addon id="repository.acestream-channels" name="[COLOR FF00FFFF]Gunter25 Addons[/COLOR]" version="1.2.4" provider-name="Gunter25">
+    <extension point="xbmc.addon.repository" name="Gunter25 Addons">
+        <dir>
+            <info compressed="false">https://gunter257.github.io/repoachannels/addons.xml</info>
+            <checksum>https://gunter257.github.io/repoachannels/addons.xml.md5</checksum>
+            <datadir zip="true">https://gunter257.github.io/repoachannels/repo/</datadir>
+        </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary>Repositorio oficial de addons de Gunter25</summary>
+        <description>
+            Este repositorio contiene los addons creados y mantenidos por Gunter25.
+        </description>
+        <platform>all</platform>
+        <assets>
+            <icon>icon.png</icon>
+        </assets>
+    </extension>
+</addon>
+</addons>
